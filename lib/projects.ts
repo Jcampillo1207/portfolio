@@ -34,5 +34,17 @@ export const projects = [
     description:
       "Real estate platform for a Torreón agency. Property catalog for buyers, lead tracking and follow-up for agents.",
     link: "https://montarabr.com",
-  }
+  },
+  {
+    name: "Casa Sana",
+    description:
+      "24/7 medical guidance over WhatsApp for Mexican families. One membership, a shared clinical record and licensed doctors when a case needs one.",
+    link: "https://tucasasana.com",
+  },
+  {
+    name: "Fortalink",
+    description:
+      "Landing page for a labor-law document platform. Companies track employee files across branches, from hiring to court ruling.",
+    link: "https://fortalink.com",
+  },
 ]
