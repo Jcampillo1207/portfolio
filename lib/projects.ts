@@ -47,4 +47,10 @@ export const projects = [
       "Landing page for a labor-law document platform. Companies track employee files across branches, from hiring to court ruling.",
     link: "https://fortalink.com",
   },
+  {
+    name: "Muvarel",
+    description:
+      "Operations platform for real estate developers. Live inventory, presales, collections and commissions, plus a broker network with an AI agent.",
+    link: "https://muvarel.com",
+  },
 ]
