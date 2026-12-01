@@ -53,4 +53,16 @@ export const projects = [
       "Operations platform for real estate developers. Live inventory, presales, collections and commissions, plus a broker network with an AI agent.",
     link: "https://muvarel.com",
   },
+  {
+    name: "MunicipioSeguro",
+    description:
+      "Public safety software for municipalities. Police, traffic, forensics and civic courts share one case file, captured on tablets even offline.",
+    link: "https://municipioseguro.mx",
+  },
+  {
+    name: "Cocinalta",
+    description:
+      "Custom kitchens sold online in Mexico. Design your kitchen in the browser with live pricing, get a quote, pay online and have it installed.",
+    link: "https://www.cocinalta.com",
+  },
 ]
